@@ -7,7 +7,7 @@ End-to-end pipeline on 7 US bond ETFs (SHY, IEI, IEF, TLT, LQD, HYG, TIP): data 
 - Portfolio: inverse-volatility base weights (63-day vol) tilted by the combined signal, long-only
 - Backtest: monthly rebalance, weights lagged one day (no look-ahead), 5bp transaction cost per unit of turnover
 
-## Results ([START YEAR]-[END YEAR])
+## Results (2007-2026)
 
 | | Ann. return | Ann. vol | Sharpe | Max drawdown | Turnover |
 |---|---|---|---|---|---|
